@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fanco Hospitality Hotel | Luxury & Serenity in Bamahu, Wa</title>
+    <meta name="description" content="Experience luxury, spacious AC rooms, free breakfast, swimming pool, and world-class conference facilities at Fanco Hospitality Hotel, SDD - UBIDS, Bamahu, Wa, Ghana.">
+
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: {
+                            DEFAULT: '#11221E',
+                            light: '#1B332D',
+                            dark: '#0A1512',
+                        },
+                        gold: {
+                            DEFAULT: '#C5A059',
+                            light: '#D4B577',
+                            dark: '#A88440',
+                        },
+                        ivory: {
+                            DEFAULT: '#F9F7F2',
+                            dark: '#EFEBE1',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Inter"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for micro-interactions, media framing, and fallback styling -->
+    <style>
+        /*
+         * Asset hosting note:
+         * Place unnamed.jpg, unnamed (1).jpg, unnamed (2).jpg, unnamed (3).jpg,
+         * unnamed (4).jpg, unnamed (7).jpg, unnamed (9).jpg, unnamed (13).jpg,
+         * unnamed (16).jpg, and unnamed (17).jpg in the same directory as index.html.
+         */
+        body {
+            background-color: #F9F7F2;
+            color: #11221E;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-serif {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* Glassmorphic Header on Scroll */
+        .nav-scrolled {
+            background-color: rgba(17, 34, 30, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.35);
+            padding-top: 0.75rem !important;
+            padding-bottom: 0.75rem !important;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.22);
+        }
+
+        /* Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+
+        /* Card hover lift */
+        .luxury-card {
+            transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .luxury-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px -10px rgba(17, 34, 30, 0.14);
+        }
+
+        /* FAQ Accordion Animation */
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), padding 0.3s ease;
+        }
+        .faq-item.open .faq-content {
+            max-height: 300px;
+        }
+        .faq-item.open .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        /* Subtle Hero Image Ken Burns effect */
+        @keyframes slowZoom {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.07); }
+        }
+        .hero-bg-zoom {
+            animation: slowZoom 22s ease-in-out infinite alternate;
+        }
+
+        /* Graceful fallback frame styling when an image fails to load */
+        .hotel-img.is-fallback {
+            object-fit: contain;
+            padding: 1rem;
+            background: linear-gradient(135deg, #11221E 0%, #1B332D 100%);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F9F7F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #A88440;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-forest">
+
+    <!-- 1. Sticky Navigation -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-5 px-4 sm:px-8 lg:px-12">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group focus:outline-none">
+                <div class="w-10 h-10 rounded-full border border-gold/60 bg-forest/60 flex items-center justify-center text-gold font-serif font-bold text-lg group-hover:bg-gold group-hover:text-forest transition-colors duration-300">
+                    F
+                </div>
+                <div>
+                    <span class="block font-serif text-xl sm:text-2xl font-semibold text-white tracking-wide leading-none">Fanco Hospitality</span>
+                    <span class="block text-[10px] tracking-[0.25em] text-gold uppercase mt-1">Hotel • Bamahu, Wa</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ivory/90">
+                <a href="#rooms" class="hover:text-gold transition-colors">Rooms & Suites</a>
+                <a href="#amenities" class="hover:text-gold transition-colors">Amenities</a>
+                <a href="#dining" class="hover:text-gold transition-colors">Dining</a>
+                <a href="#events" class="hover:text-gold transition-colors">Conference & Events</a>
+                <a href="#gallery" class="hover:text-gold transition-colors">Gallery</a>
+                <a href="#about" class="hover:text-gold transition-colors">About Us</a>
+                <a href="#contact" class="hover:text-gold transition-colors">Contact</a>
+            </nav>
+
+            <!-- CTA & Mobile Toggle -->
+            <div class="flex items-center gap-3">
+                <button onclick="openBookingModal('Executive Suite', 948)" class="hidden sm:inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-forest font-semibold text-sm px-5 py-2.5 rounded-full transition-all duration-300 shadow-lg hover:shadow-gold/25">
+                    <span>Book Direct</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </button>
+
+                <!-- Mobile Hamburger -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-full border border-white/20 text-white hover:border-gold hover:text-gold transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Slide-Out Menu -->
+    <div id="mobile-menu" class="fixed inset-0 z-50 hidden">
+        <div id="mobile-menu-overlay" class="absolute inset-0 bg-forest-dark/80 backdrop-blur-sm transition-opacity"></div>
+        <div class="absolute right-0 top-0 bottom-0 w-72 max-w-[85vw] bg-forest border-l border-gold/20 p-6 flex flex-col shadow-2xl">
+            <div class="flex items-center justify-between pb-6 border-b border-white/10">
+                <span class="font-serif text-xl text-white">Fanco <span class="text-gold">Hotel</span></span>
+                <button id="close-menu-btn" aria-label="Close Menu" class="p-2 text-ivory/70 hover:text-gold">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+            <nav class="flex flex-col gap-5 py-8 text-base text-ivory/90 font-medium">
+                <a href="#rooms" class="mobile-link hover:text-gold transition-colors">Rooms & Suites</a>
+                <a href="#amenities" class="mobile-link hover:text-gold transition-colors">Amenities & Pool</a>
+                <a href="#dining" class="mobile-link hover:text-gold transition-colors">Restaurant & Buffet</a>
+                <a href="#events" class="mobile-link hover:text-gold transition-colors">Conference & Events</a>
+                <a href="#gallery" class="mobile-link hover:text-gold transition-colors">Photo Gallery</a>
+                <a href="#about" class="mobile-link hover:text-gold transition-colors">Vision, Mission & Values</a>
+                <a href="#faq" class="mobile-link hover:text-gold transition-colors">Location & FAQ</a>
+            </nav>
+            <div class="mt-auto space-y-4">
+                <a href="tel:0551504549" class="flex items-center gap-3 text-sm text-gold hover:underline">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                    055 150 4549
+                </a>
+                <button onclick="openBookingModal('Executive Suite', 948); toggleMobileMenu();" class="w-full bg-gold hover:bg-gold-light text-forest font-semibold py-3 rounded-full transition-colors">
+                    Book Direct Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Full-Bleed Hero Section (unnamed.jpg) -->
+    <section class="relative min-h-[92vh] lg:min-h-[96vh] flex items-center justify-center pt-24 pb-32 px-4 sm:px-8 overflow-hidden bg-forest">
+        <div class="absolute inset-0 z-0">
+            <img src="unnamed.jpg"
+                 data-fallback-label="Fanco Exterior • Bamahu"
+                 onerror="handleImageFallback(this)"
+                 alt="Fanco Hospitality Hotel building exterior with balconies and palms"
+                 class="hotel-img w-full h-full object-cover hero-bg-zoom opacity-55">
+            <div class="absolute inset-0 bg-gradient-to-b from-forest/85 via-forest/60 to-forest"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gold/40 text-gold text-xs sm:text-sm font-medium tracking-[0.2em] uppercase mb-6">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold animate-pulse"></span>
+                SDD - UBIDS, BAMAHU • WA
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-white font-semibold leading-[1.12] tracking-tight mb-6">
+                Luxury & Serenity in the Heart of <span class="text-gold italic">Bamahu</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-ivory/85 font-light leading-relaxed mb-10">
+                Experience refined Ghanaian hospitality featuring spacious air-conditioned rooms, complimentary breakfast, a refreshing swimming pool, and expansive conference facilities tailored for business and leisure.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
+                <a href="#rooms" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gold hover:bg-gold-light text-forest font-semibold transition-all duration-300 shadow-lg hover:shadow-gold/30">
+                    Explore Rooms & Suites
+                </a>
+                <a href="#events" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-white/30 hover:border-gold text-white hover:text-gold font-medium backdrop-blur-sm transition-all duration-300">
+                    Conference & Events
+                </a>
+            </div>
+
+            <!-- Floating Horizontal Quick Booking Bar -->
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl sm:rounded-full p-2 sm:p-2.5 shadow-2xl border border-gold/30 text-left">
+                <form id="quick-booking-form" class="grid grid-cols-1 sm:grid-cols-4 gap-2 items-center">
+                    <div class="px-4 py-2 border-b sm:border-b-0 sm:border-r border-forest/10">
+                        <label class="block text-[10px] font-bold uppercase tracking-wider text-forest/60 mb-0.5">Check-In</label>
+                        <input type="date" id="hero-checkin" class="w-full text-sm font-medium text-forest focus:outline-none bg-transparent" required>
+                    </div>
+                    <div class="px-4 py-2 border-b sm:border-b-0 sm:border-r border-forest/10">
+                        <label class="block text-[10px] font-bold uppercase tracking-wider text-forest/60 mb-0.5">Check-Out</label>
+                        <input type="date" id="hero-checkout" class="w-full text-sm font-medium text-forest focus:outline-none bg-transparent" required>
+                    </div>
+                    <div class="px-4 py-2">
+                        <label class="block text-[10px] font-bold uppercase tracking-wider text-forest/60 mb-0.5">Guests</label>
+                        <select id="hero-guests" class="w-full text-sm font-medium text-forest focus:outline-none bg-transparent">
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4+ Guests / Family</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full h-full min-h-[48px] bg-forest hover:bg-forest-light text-gold font-semibold text-sm px-6 py-3 rounded-xl sm:rounded-full transition-colors flex items-center justify-center gap-2">
+                        <span>Check Availability</span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Trust & Highlights Strip -->
+    <section class="relative z-20 -mt-10 px-4 sm:px-8">
+        <div class="max-w-6xl mx-auto bg-forest-light border border-gold/25 rounded-2xl shadow-xl py-6 px-6 sm:px-10">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 text-white">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-gold/15 flex items-center justify-center text-gold shrink-0">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <div>
+                        <p class="font-serif text-lg font-semibold leading-tight">3.8★ Rating</p>
+                        <p class="text-xs text-ivory/70">118 Google Reviews</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-gold/15 flex items-center justify-center text-gold shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                    </div>
+                    <div>
+                        <p class="font-serif text-lg font-semibold leading-tight">Free Breakfast</p>
+                        <p class="text-xs text-ivory/70">Included with stays</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-gold/15 flex items-center justify-center text-gold shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/></svg>
+                    </div>
+                    <div>
+                        <p class="font-serif text-lg font-semibold leading-tight">Free Parking</p>
+                        <p class="text-xs text-ivory/70">Secure private grounds</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3.5">
+                    <div class="w-11 h-11 rounded-xl bg-gold/15 flex items-center justify-center text-gold shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <div>
+                        <p class="font-serif text-lg font-semibold leading-tight">24/7 Service</p>
+                        <p class="text-xs text-ivory/70">Front Desk & Room Service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Rooms & Suites Section (unnamed (1).jpg, unnamed (2).jpg, unnamed (3).jpg) -->
+    <section id="rooms" class="py-20 lg:py-28 px-4 sm:px-8 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+            <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Accommodations</span>
+            <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-forest font-semibold mt-2 mb-4">Spacious Rooms & Suites</h2>
+            <p class="text-forest/70 leading-relaxed">
+                Thoughtfully designed for serene rest in Bamahu. Every room includes air conditioning, complimentary breakfast, and warm attentive service.
+            </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap justify-center gap-2.5 mb-12 reveal delay-100">
+            <button data-filter="all" class="room-filter-btn active px-6 py-2.5 rounded-full text-sm font-medium bg-forest text-gold transition-all">All Rooms</button>
+            <button data-filter="standard" class="room-filter-btn px-6 py-2.5 rounded-full text-sm font-medium bg-ivory-dark text-forest hover:bg-gold/20 transition-all">Deluxe Room</button>
+            <button data-filter="suites" class="room-filter-btn px-6 py-2.5 rounded-full text-sm font-medium bg-ivory-dark text-forest hover:bg-gold/20 transition-all">Executive Suite</button>
+            <button data-filter="family" class="room-filter-btn px-6 py-2.5 rounded-full text-sm font-medium bg-ivory-dark text-forest hover:bg-gold/20 transition-all">Family Suite</button>
+        </div>
+
+        <!-- Rooms Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Room 1: Deluxe Room -> unnamed (1).jpg -->
+            <article class="room-card luxury-card bg-white rounded-2xl overflow-hidden border border-forest/10 flex flex-col reveal" data-category="standard">
+                <div class="relative h-64 overflow-hidden bg-forest/10">
+                    <img src="unnamed (1).jpg"
+                         data-fallback-label="Deluxe Room • unnamed (1).jpg"
+                         onerror="handleImageFallback(this)"
+                         alt="Deluxe Room with black headboard, desk, TV, and ceiling fan"
+                         class="hotel-img w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    <div class="absolute top-4 left-4 bg-forest/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
+                        Bright & Airy
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-start justify-between gap-4 mb-2">
+                        <h3 class="font-serif text-2xl font-semibold text-forest">Deluxe Room</h3>
+                        <div class="text-right shrink-0">
+                            <span class="block font-serif text-xl font-bold text-gold-dark">GH₵520</span>
+                            <span class="block text-[11px] text-forest/50 uppercase">per night</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-forest/70 mb-5">Bright room with a statement black headboard, work desk, wall-mounted TV, ceiling fan, and serene comfort.</p>
+
+                    <div class="flex flex-wrap gap-2 mb-6 mt-auto">
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Work Desk & TV</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Free Breakfast</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">AC & Ceiling Fan</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Private Bath</span>
+                    </div>
+
+                    <button onclick="openBookingModal('Deluxe Room', 520)" class="w-full py-3 rounded-xl bg-forest hover:bg-forest-light text-gold font-semibold text-sm transition-colors">
+                        Book Deluxe Room
+                    </button>
+                </div>
+            </article>
+
+            <!-- Room 2: Executive Suite -> unnamed (2).jpg -->
+            <article class="room-card luxury-card bg-white rounded-2xl overflow-hidden border border-forest/10 flex flex-col reveal delay-100" data-category="suites">
+                <div class="relative h-64 overflow-hidden bg-forest/10">
+                    <img src="unnamed (2).jpg"
+                         data-fallback-label="Executive Suite • unnamed (2).jpg"
+                         onerror="handleImageFallback(this)"
+                         alt="Executive Suite with lounge armchairs, wardrobe, and moody accent lighting"
+                         class="hotel-img w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    <div class="absolute top-4 left-4 bg-gold text-forest text-xs font-semibold px-3 py-1 rounded-full">
+                        Signature Suite
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-start justify-between gap-4 mb-2">
+                        <h3 class="font-serif text-2xl font-semibold text-forest">Executive Suite</h3>
+                        <div class="text-right shrink-0">
+                            <span class="block font-serif text-xl font-bold text-gold-dark">GH₵948</span>
+                            <span class="block text-[11px] text-forest/50 uppercase">per night</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-forest/70 mb-5">Elevated suite featuring plush lounge armchairs, full wardrobe cabinetry, mirror, and moody evening accent lighting.</p>
+
+                    <div class="flex flex-wrap gap-2 mb-6 mt-auto">
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Lounge Seating</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Free Breakfast</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Accent Lighting</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Full Wardrobe</span>
+                    </div>
+
+                    <button onclick="openBookingModal('Executive Suite', 948)" class="w-full py-3 rounded-xl bg-forest hover:bg-forest-light text-gold font-semibold text-sm transition-colors">
+                        Book Executive Suite
+                    </button>
+                </div>
+            </article>
+
+            <!-- Room 3: Family Suite -> unnamed (3).jpg -->
+            <article class="room-card luxury-card bg-white rounded-2xl overflow-hidden border border-forest/10 flex flex-col reveal delay-200" data-category="family">
+                <div class="relative h-64 overflow-hidden bg-forest/10">
+                    <img src="unnamed (3).jpg"
+                         data-fallback-label="Family Suite • unnamed (3).jpg"
+                         onerror="handleImageFallback(this)"
+                         alt="Family Suite spacious room with black headboard and seating area"
+                         class="hotel-img w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    <div class="absolute top-4 left-4 bg-forest/90 backdrop-blur-sm text-gold text-xs font-semibold px-3 py-1 rounded-full">
+                        Best for Families
+                    </div>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex items-start justify-between gap-4 mb-2">
+                        <h3 class="font-serif text-2xl font-semibold text-forest">Family Suite</h3>
+                        <div class="text-right shrink-0">
+                            <span class="block font-serif text-xl font-bold text-gold-dark">GH₵780</span>
+                            <span class="block text-[11px] text-forest/50 uppercase">per night</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-forest/70 mb-5">Spacious room with generous floor space, crisp bedding, black headboard, and relaxed seating area for families.</p>
+
+                    <div class="flex flex-wrap gap-2 mb-6 mt-auto">
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Spacious Layout</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Free Breakfast</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">Seating Area</span>
+                        <span class="text-xs px-3 py-1 rounded-full bg-ivory text-forest/80 border border-forest/10">24/7 Service</span>
+                    </div>
+
+                    <button onclick="openBookingModal('Family Suite', 780)" class="w-full py-3 rounded-xl bg-forest hover:bg-forest-light text-gold font-semibold text-sm transition-colors">
+                        Book Family Suite
+                    </button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 5. Amenities, Pool, Dining & Poolside Events Grid (unnamed (4).jpg, unnamed (7).jpg, unnamed (9).jpg) -->
+    <section id="amenities" class="py-20 bg-ivory-dark/65 border-y border-forest/5 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Hotel Experiences</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-forest font-semibold mt-2 mb-4">Pool, Buffet Dining & Celebrations</h2>
+                <p class="text-forest/70">Unwind beside our open-air swimming pool, savor gold-chafing buffet spreads, or host lively poolside canopies in Bamahu.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Pool / Leisure Card -> unnamed (4).jpg -->
+                <article class="luxury-card bg-white rounded-2xl overflow-hidden border border-forest/10 reveal">
+                    <div class="h-56 overflow-hidden bg-forest/10">
+                        <img src="unnamed (4).jpg"
+                             data-fallback-label="Swimming Pool • unnamed (4).jpg"
+                             onerror="handleImageFallback(this)"
+                             alt="Outdoor swimming pool under clear sky at Fanco Hospitality Hotel"
+                             class="hotel-img w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-gold-dark">Pool & Leisure</span>
+                        <h3 class="font-serif text-2xl font-semibold text-forest mt-1 mb-2">Outdoor Swimming Pool</h3>
+                        <p class="text-sm text-forest/70 leading-relaxed">Sunlit poolside lounging framed by palms and spacious grounds for afternoon relaxation.</p>
+                    </div>
+                </article>
+
+                <!-- Dining & Buffet Card -> unnamed (7).jpg -->
+                <article id="dining" class="luxury-card bg-white rounded-2xl overflow-hidden border border-forest/10 reveal delay-100">
+                    <div class="h-56 overflow-hidden bg-forest/10">
+                        <img src="unnamed (7).jpg"
+                             data-fallback-label="Buffet Dining • unnamed (7).jpg"
+                             onerror="handleImageFallback(this)"
+                             alt="Gold chafing dishes with rice, stews, and buffet setup"
+                             class="hotel-img w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-gold-dark">Dining & Buffet</span>
+                        <h3 class="font-serif text-2xl font-semibold text-forest mt-1 mb-2">Signature Buffet & Stews</h3>
+                        <p class="text-sm text-forest/70 leading-relaxed">Warm Ghanaian rice dishes, rich stews, and banquet chafing setups prepared for guests and events.</p>
+                    </div>
+                </article>
+
+                <!-- Poolside Events Card -> unnamed (9).jpg -->
+                <article class="luxury-card bg-white rounded-2xl overflow-hidden border border-forest/10 reveal delay-200">
+                    <div class="h-56 overflow-hidden bg-forest/10">
+                        <img src="unnamed (9).jpg"
+                             data-fallback-label="Poolside Events • unnamed (9).jpg"
+                             onerror="handleImageFallback(this)"
+                             alt="Poolside canopy gathering and guests at Fanco Hospitality Hotel"
+                             class="hotel-img w-full h-full object-cover transition-transform duration-700 hover:scale-105">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-[11px] font-bold uppercase tracking-widest text-gold-dark">Poolside Events</span>
+                        <h3 class="font-serif text-2xl font-semibold text-forest mt-1 mb-2">Canopy Gatherings</h3>
+                        <p class="text-sm text-forest/70 leading-relaxed">Shaded poolside canopies ideal for weekend promos, social mixers, and family celebrations.</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Restaurant Dining Room Feature (unnamed (13).jpg) -->
+            <div class="bg-white rounded-3xl overflow-hidden border border-forest/10 shadow-sm grid grid-cols-1 lg:grid-cols-12 reveal">
+                <div class="lg:col-span-7 h-72 lg:h-auto min-h-[320px] overflow-hidden bg-forest/10">
+                    <img src="unnamed (13).jpg"
+                         data-fallback-label="Dining Room • unnamed (13).jpg"
+                         onerror="handleImageFallback(this)"
+                         alt="Tiled dining room with wooden tables and kente-patterned buffet cloth"
+                         class="hotel-img w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-5 p-8 lg:p-10 flex flex-col justify-center">
+                    <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Restaurant & Lounge</span>
+                    <h3 class="font-serif text-3xl font-semibold text-forest mt-2 mb-4">Kente-Accented Dining Hall</h3>
+                    <p class="text-sm sm:text-base text-forest/75 leading-relaxed mb-6">
+                        Dine in our bright, tiled restaurant featuring sturdy wooden tables, ceiling fans, kente-patterned buffet linens, and attentive 24-hour service for breakfast, lunch, and dinner.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <button onclick="openBookingModal('Restaurant & Buffet Table', 0)" class="px-6 py-3 rounded-xl bg-forest hover:bg-forest-light text-gold font-semibold text-sm transition-colors">
+                            Reserve Dining / Buffet
+                        </button>
+                        <a href="tel:0551504549" class="px-6 py-3 rounded-xl border border-forest/20 text-forest hover:border-gold font-medium text-sm transition-colors">
+                            Call 055 150 4549
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Conference & Events Spotlight (unnamed (16).jpg & unnamed (17).jpg) -->
+    <section id="events" class="py-20 lg:py-28 bg-forest text-white px-4 sm:px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5 reveal">
+                <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Meetings & Celebrations</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold mt-3 mb-6 leading-tight">
+                    Double-Height Conference & Banquet Hall
+                </h2>
+                <p class="text-ivory/80 leading-relaxed mb-6">
+                    Host SDD-UBIDS symposiums, corporate retreats, church conventions, and weddings inside our expansive double-height hall complete with upper gallery seating and full catering support.
+                </p>
+                <ul class="space-y-3.5 mb-8 text-sm text-ivory/90">
+                    <li class="flex items-center gap-3">
+                        <span class="w-5 h-5 rounded-full bg-gold/20 text-gold flex items-center justify-center text-xs">✓</span>
+                        Main floor banquet tables & upper balcony gallery
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-5 h-5 rounded-full bg-gold/20 text-gold flex items-center justify-center text-xs">✓</span>
+                        Custom buffet catering & coffee break packages
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-5 h-5 rounded-full bg-gold/20 text-gold flex items-center justify-center text-xs">✓</span>
+                        Free private parking & on-site guest rooms
+                    </li>
+                </ul>
+                <button onclick="openBookingModal('Conference & Event Inquiry', 0)" class="inline-flex items-center gap-2 bg-gold hover:bg-gold-light text-forest font-semibold px-7 py-3.5 rounded-full transition-colors">
+                    <span>Request Event Quote</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </button>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5 reveal delay-200">
+                <div class="rounded-2xl overflow-hidden border border-gold/30 shadow-2xl bg-forest-light">
+                    <img src="unnamed (16).jpg"
+                         data-fallback-label="Main Hall • unnamed (16).jpg"
+                         onerror="handleImageFallback(this)"
+                         alt="Large double-height conference hall with upper gallery and seating"
+                         class="hotel-img w-full h-72 sm:h-80 object-cover">
+                    <div class="px-4 py-3 text-xs text-ivory/80 flex items-center justify-between">
+                        <span>Main Floor Layout</span>
+                        <span class="text-gold font-medium">Banquet & Seminar</span>
+                    </div>
+                </div>
+
+                <div class="rounded-2xl overflow-hidden border border-gold/30 shadow-2xl bg-forest-light">
+                    <img src="unnamed (17).jpg"
+                         data-fallback-label="Gallery View • unnamed (17).jpg"
+                         onerror="handleImageFallback(this)"
+                         alt="Alternate upper gallery view of Fanco Hospitality conference hall"
+                         class="hotel-img w-full h-72 sm:h-80 object-cover">
+                    <div class="px-4 py-3 text-xs text-ivory/80 flex items-center justify-between">
+                        <span>Upper Gallery View</span>
+                        <span class="text-gold font-medium">Overflow Seating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Photo Gallery Strip (All 10 Uploaded Photos) -->
+    <section id="gallery" class="py-16 px-4 sm:px-8 max-w-7xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 reveal">
+            <div>
+                <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Visual Tour</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-forest font-semibold mt-1">Inside Fanco Hospitality</h2>
+            </div>
+            <p class="text-sm text-forest/65">Every angle from Bamahu — exterior, suites, pool, dining, and hall.</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3.5 reveal delay-100">
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed.jpg" data-fallback-label="Exterior" onerror="handleImageFallback(this)" alt="Hotel Exterior" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Exterior Facade</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (1).jpg" data-fallback-label="Deluxe Room" onerror="handleImageFallback(this)" alt="Deluxe Room" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Deluxe Room</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (2).jpg" data-fallback-label="Executive Suite" onerror="handleImageFallback(this)" alt="Executive Suite" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Executive Suite</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (3).jpg" data-fallback-label="Family Suite" onerror="handleImageFallback(this)" alt="Family Suite" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Family Suite</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (4).jpg" data-fallback-label="Pool" onerror="handleImageFallback(this)" alt="Swimming Pool" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Swimming Pool</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (7).jpg" data-fallback-label="Buffet" onerror="handleImageFallback(this)" alt="Buffet Setup" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Gold Buffet</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (9).jpg" data-fallback-label="Poolside" onerror="handleImageFallback(this)" alt="Poolside Gathering" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Poolside Events</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (13).jpg" data-fallback-label="Dining Room" onerror="handleImageFallback(this)" alt="Dining Room" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Dining Hall</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (16).jpg" data-fallback-label="Banquet Hall" onerror="handleImageFallback(this)" alt="Banquet Hall" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Conference Hall</figcaption>
+            </figure>
+            <figure class="group relative aspect-[4/3] rounded-xl overflow-hidden bg-forest/10 border border-forest/10">
+                <img src="unnamed (17).jpg" data-fallback-label="Gallery View" onerror="handleImageFallback(this)" alt="Gallery View" class="hotel-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <figcaption class="absolute inset-x-0 bottom-0 bg-forest/80 text-white text-[11px] px-2.5 py-1.5">Gallery Seating</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- 8. About Us (Exterior Feature + Vision, Mission, Values) -->
+    <section id="about" class="py-20 lg:py-28 px-4 sm:px-8 max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-14 reveal">
+            <div class="lg:col-span-6 rounded-3xl overflow-hidden border border-forest/10 shadow-md bg-forest/10">
+                <img src="unnamed.jpg"
+                     data-fallback-label="Hotel Facade • unnamed.jpg"
+                     onerror="handleImageFallback(this)"
+                     alt="Multi-story facade of Fanco Hospitality Hotel"
+                     class="hotel-img w-full h-72 sm:h-80 object-cover">
+            </div>
+            <div class="lg:col-span-6">
+                <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Our Identity</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl text-forest font-semibold mt-2 mb-4">Purposeful Excellence in Bamahu</h2>
+                <p class="text-forest/75 leading-relaxed mb-5">
+                    Situated near SDD - UBIDS in Bamahu, Wa, our multi-story property blends generous open grounds, private balconies, comfortable rooms, and large event capacity for scholars, families, and travelers.
+                </p>
+                <div class="flex flex-wrap gap-3 text-xs font-semibold text-forest">
+                    <span class="px-3.5 py-1.5 rounded-full bg-ivory-dark border border-gold/30">15 Min to Wa Na Palace</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-ivory-dark border border-gold/30">Free Private Parking</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-ivory-dark border border-gold/30">24/7 Front Desk</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="luxury-card bg-white p-8 rounded-2xl border-t-4 border-gold shadow-sm reveal">
+                <h3 class="font-serif text-2xl font-semibold text-forest mb-4">Our Vision</h3>
+                <p class="text-forest/75 leading-relaxed text-sm sm:text-base italic">
+                    "Hub of excellence in the hospitality industry devoted to satisfying the taste and expectations of our cherished clients and stakeholders."
+                </p>
+            </div>
+
+            <div class="luxury-card bg-forest text-white p-8 rounded-2xl border-t-4 border-gold shadow-lg reveal delay-100">
+                <h3 class="font-serif text-2xl font-semibold text-gold mb-4">Our Mission</h3>
+                <p class="text-ivory/85 leading-relaxed text-sm sm:text-base">
+                    "To provide a standard of excellence in the hospitality industry deliberately designed to satisfy our guests. Our brand purposefully crafted to leave a memorable experience and an exciting impression in the minds of our clients."
+                </p>
+            </div>
+
+            <div class="luxury-card bg-white p-8 rounded-2xl border-t-4 border-gold shadow-sm reveal delay-200">
+                <h3 class="font-serif text-2xl font-semibold text-forest mb-4">Our Values</h3>
+                <p class="text-forest/75 leading-relaxed text-sm sm:text-base italic">
+                    "Our core values dictate that we are Fanco in creating excellent in the hospitality industry."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Guest Reviews Grid -->
+    <section id="reviews" class="py-20 bg-ivory-dark/50 border-t border-forest/5 px-4 sm:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+                <div>
+                    <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Guest Experiences</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-forest font-semibold mt-2">What Our Guests Say</h2>
+                </div>
+                <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-forest/10 text-sm font-medium text-forest">
+                    <span class="text-gold">★★★★★</span>
+                    <span>3.8 / 5 from 118 Google Reviews</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-forest/10 shadow-sm reveal">
+                    <div class="flex text-gold text-sm mb-3">★★★★★</div>
+                    <p class="text-sm text-forest/80 leading-relaxed mb-4">
+                        "Rooms extra clean and neat. Very comfortable and workers very friendly. Enjoyed breakfast and the great view."
+                    </p>
+                    <p class="text-xs font-bold text-forest uppercase tracking-wider">— Prince Opare</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-forest/10 shadow-sm reveal delay-100">
+                    <div class="flex text-gold text-sm mb-3">★★★★★</div>
+                    <p class="text-sm text-forest/80 leading-relaxed mb-4">
+                        "Good environment with world class conference hall. Very nice place for relaxation with spacious rooms."
+                    </p>
+                    <p class="text-xs font-bold text-forest uppercase tracking-wider">— Osman Venkuro</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-forest/10 shadow-sm reveal delay-200">
+                    <div class="flex text-gold text-sm mb-3">★★★★☆</div>
+                    <p class="text-sm text-forest/80 leading-relaxed mb-4">
+                        "The place is such a genius, very spacious environment and quiet atmosphere. I love to visit the place again."
+                    </p>
+                    <p class="text-xs font-bold text-forest uppercase tracking-wider">— Osei Mensah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Location & FAQ Accordion -->
+    <section id="faq" class="py-20 lg:py-28 px-4 sm:px-8 max-w-4xl mx-auto">
+        <div class="text-center mb-12 reveal">
+            <span class="text-gold text-xs font-bold tracking-[0.22em] uppercase">Plan Your Stay</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-forest font-semibold mt-2">Frequently Asked Questions</h2>
+        </div>
+
+        <div class="space-y-4 reveal delay-100">
+            <div class="faq-item bg-white rounded-2xl border border-forest/10 overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest">
+                    <span>Does Fanco Hospitality Hotel offer free Wi-Fi?</span>
+                    <span class="faq-icon text-gold text-2xl font-light transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content px-6 text-sm text-forest/75 leading-relaxed">
+                    <p class="pb-5">Wi-Fi is available on the property for an extra charge. Please inquire at our 24-hour front desk upon check-in for connection packages.</p>
+                </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-2xl border border-forest/10 overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest">
+                    <span>Is parking available at the hotel?</span>
+                    <span class="faq-icon text-gold text-2xl font-light transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content px-6 text-sm text-forest/75 leading-relaxed">
+                    <p class="pb-5">Yes, we offer spacious, secure, and completely free private parking on-site for all our guests and conference attendees.</p>
+                </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-2xl border border-forest/10 overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest">
+                    <span>How long does it take to get to Wa Na Palace?</span>
+                    <span class="faq-icon text-gold text-2xl font-light transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content px-6 text-sm text-forest/75 leading-relaxed">
+                    <p class="pb-5">Fanco Hospitality Hotel is conveniently located approximately 15 minutes away from the historic Wa Na Palace.</p>
+                </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-2xl border border-forest/10 overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest">
+                    <span>Do you offer a Wa Airport shuttle?</span>
+                    <span class="faq-icon text-gold text-2xl font-light transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content px-6 text-sm text-forest/75 leading-relaxed">
+                    <p class="pb-5">Yes, airport shuttle service can be arranged for an extra charge. Simply note your flight details when booking via WhatsApp or call us directly at 055 150 4549.</p>
+                </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-2xl border border-forest/10 overflow-hidden">
+                <button class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-forest">
+                    <span>What is the check-out time?</span>
+                    <span class="faq-icon text-gold text-2xl font-light transition-transform duration-300">+</span>
+                </button>
+                <div class="faq-content px-6 text-sm text-forest/75 leading-relaxed">
+                    <p class="pb-5">Our standard check-out time is 11:00 AM. Late check-out requests can be discussed with our 24-hour front desk subject to availability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Dark Luxury Footer -->
+    <footer id="contact" class="bg-forest-dark text-ivory/80 pt-16 pb-10 px-4 sm:px-8 border-t border-gold/20">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+            <div class="lg:col-span-2">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full border border-gold bg-forest flex items-center justify-center text-gold font-serif font-bold text-lg">F</div>
+                    <span class="font-serif text-2xl text-white font-semibold">Fanco Hospitality Hotel</span>
+                </div>
+                <p class="text-sm text-ivory/65 max-w-md leading-relaxed mb-5">
+                    Hub of excellence in the hospitality industry devoted to satisfying the taste and expectations of our cherished clients and stakeholders.
+                </p>
+                <p class="text-sm text-gold font-medium">Check-out time: 11:00 AM • No Pets Allowed</p>
+            </div>
+
+            <div>
+                <h4 class="font-serif text-lg text-white mb-4">Quick Links</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#rooms" class="hover:text-gold transition-colors">Rooms & Suites</a></li>
+                    <li><a href="#amenities" class="hover:text-gold transition-colors">Amenities & Pool</a></li>
+                    <li><a href="#dining" class="hover:text-gold transition-colors">Dining & Buffet</a></li>
+                    <li><a href="#events" class="hover:text-gold transition-colors">Conference & Events</a></li>
+                    <li><a href="#gallery" class="hover:text-gold transition-colors">Photo Gallery</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-serif text-lg text-white mb-4">Contact Us</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-start gap-2.5">
+                        <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        <span>SDD - UBIDS, Bamahu, Wa, Ghana</span>
+                    </li>
+                    <li class="flex items-center gap-2.5">
+                        <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                        <a href="tel:0551504549" class="text-white hover:text-gold font-medium transition-colors">055 150 4549</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/50">
+            <p>&copy; 2026 Fanco Hospitality Hotel. All rights reserved.</p>
+            <p>Direct bookings confirmed via WhatsApp concierge.</p>
+        </div>
+    </footer>
+
+    <!-- Booking / Inquiry Modal -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div onclick="closeBookingModal()" class="absolute inset-0 bg-forest-dark/80 backdrop-blur-sm"></div>
+        <div class="relative bg-white rounded-3xl w-full max-w-lg overflow-hidden shadow-2xl border border-gold/30 z-10">
+            <div class="bg-forest px-6 py-5 flex items-center justify-between">
+                <div>
+                    <span class="text-[10px] tracking-[0.2em] text-gold uppercase font-bold">Direct Reservation</span>
+                    <h3 id="modal-room-title" class="font-serif text-2xl text-white font-semibold">Executive Suite</h3>
+                </div>
+                <button onclick="closeBookingModal()" aria-label="Close modal" class="p-2 rounded-full bg-white/10 text-white hover:text-gold transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <form id="whatsapp-booking-form" class="p-6 space-y-4">
+                <input type="hidden" id="modal-room-rate" value="948">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-forest mb-1">Full Name *</label>
+                        <input type="text" id="guest-name" required placeholder="e.g. Kwame Mensah" class="w-full px-4 py-2.5 rounded-xl border border-forest/20 text-sm focus:outline-none focus:border-gold">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-forest mb-1">Phone Number *</label>
+                        <input type="tel" id="guest-phone" required placeholder="055 000 0000" class="w-full px-4 py-2.5 rounded-xl border border-forest/20 text-sm focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-forest mb-1">Check-In Date *</label>
+                        <input type="date" id="modal-checkin" required class="w-full px-4 py-2.5 rounded-xl border border-forest/20 text-sm focus:outline-none focus:border-gold">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-forest mb-1">Check-Out Date *</label>
+                        <input type="date" id="modal-checkout" required class="w-full px-4 py-2.5 rounded-xl border border-forest/20 text-sm focus:outline-none focus:border-gold">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-forest mb-1">Number of Guests / Attendees</label>
+                    <select id="modal-guests" class="w-full px-4 py-2.5 rounded-xl border border-forest/20 text-sm focus:outline-none focus:border-gold bg-white">
+                        <option value="1">1 Guest</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="Group / Event">Group / Conference Event</option>
+                    </select>
+                </div>
+
+                <div id="estimate-box" class="bg-ivory p-4 rounded-xl border border-gold/30 flex items-center justify-between">
+                    <div>
+                        <p class="text-xs text-forest/60 font-medium">Estimated Stay</p>
+                        <p id="estimate-nights" class="text-sm font-semibold text-forest">1 Night</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-xs text-forest/60 font-medium">Estimated Total</p>
+                        <p id="estimate-total" class="font-serif text-xl font-bold text-gold-dark">GH₵948</p>
+                    </div>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-forest hover:bg-forest-light text-gold font-semibold text-sm flex items-center justify-center gap-2 transition-colors shadow-lg">
+                    <span>Confirm via WhatsApp</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </button>
+                <p class="text-[11px] text-center text-forest/50">No instant card charge. Our team confirms directly via WhatsApp (+233 55 150 4549).</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript Interactions -->
+    <script>
+        // Graceful SVG data-URI fallback when local hotel image files are not yet co-hosted
+        function handleImageFallback(img) {
+            if (img.dataset.fallbackApplied) return;
+            img.dataset.fallbackApplied = 'true';
+            const label = img.dataset.fallbackLabel || 'Fanco Hospitality Hotel';
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500"><rect width="800" height="500" fill="#11221E"/><rect x="24" y="24" width="752" height="452" rx="18" fill="none" stroke="#C5A059" stroke-opacity="0.55" stroke-width="2"/><text x="400" y="235" text-anchor="middle" fill="#C5A059" font-family="Georgia, serif" font-size="34">${escapeXml(label)}</text><text x="400" y="280" text-anchor="middle" fill="#F9F7F2" fill-opacity="0.7" font-family="sans-serif" font-size="18">SDD - UBIDS, Bamahu, Wa</text></svg>`;
+            img.classList.add('is-fallback');
+            img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        function escapeXml(str) {
+            return String(str).replace(/[<>&'"]/g, (ch) => ({
+                '<': '&lt;',
+                '>': '&gt;',
+                '&': '&amp;',
+                "'": '&apos;',
+                '"': '&quot;'
+            }[ch]));
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // 1. Default dates (Today & Tomorrow)
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            const formatDate = (d) => d.toISOString().split('T')[0];
+
+            ['hero-checkin', 'modal-checkin'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.value = formatDate(today);
+            });
+            ['hero-checkout', 'modal-checkout'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.value = formatDate(tomorrow);
+            });
+
+            // 2. Sticky Glassmorphic Navbar on Scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 40) {
+                    navbar.classList.add('nav-scrolled');
+                } else {
+                    navbar.classList.remove('nav-scrolled');
+                }
+            }, { passive: true });
+
+            // 3. Scroll-Reveal Animations via IntersectionObserver
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // 4. Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const closeMenuBtn = document.getElementById('close-menu-btn');
+            const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            window.toggleMobileMenu = () => {
+                document.getElementById('mobile-menu').classList.toggle('hidden');
+            };
+            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+            closeMenuBtn.addEventListener('click', toggleMobileMenu);
+            mobileMenuOverlay.addEventListener('click', toggleMobileMenu);
+            mobileLinks.forEach(link => link.addEventListener('click', toggleMobileMenu));
+
+            // 5. Room Category Filter Tabs
+            const filterButtons = document.querySelectorAll('.room-filter-btn');
+            const roomCards = document.querySelectorAll('.room-card');
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-forest', 'text-gold', 'active');
+                        b.classList.add('bg-ivory-dark', 'text-forest');
+                    });
+                    btn.classList.remove('bg-ivory-dark', 'text-forest');
+                    btn.classList.add('bg-forest', 'text-gold', 'active');
+
+                    roomCards.forEach(card => {
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'flex';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // 6. FAQ Accordion
+            document.querySelectorAll('.faq-toggle').forEach(toggle => {
+                toggle.addEventListener('click', () => {
+                    toggle.parentElement.classList.toggle('open');
+                });
+            });
+
+            // 7. Hero Quick Booking Bar Submission
+            document.getElementById('quick-booking-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                document.getElementById('modal-checkin').value = document.getElementById('hero-checkin').value;
+                document.getElementById('modal-checkout').value = document.getElementById('hero-checkout').value;
+                document.getElementById('modal-guests').value = document.getElementById('hero-guests').value;
+                openBookingModal('Executive Suite', 948);
+            });
+
+            // 8. Recalculate Estimate when dates change
+            document.getElementById('modal-checkin').addEventListener('change', calculateEstimate);
+            document.getElementById('modal-checkout').addEventListener('change', calculateEstimate);
+
+            // 9. WhatsApp Booking Form Submit
+            document.getElementById('whatsapp-booking-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const room = document.getElementById('modal-room-title').innerText;
+                const name = document.getElementById('guest-name').value;
+                const phone = document.getElementById('guest-phone').value;
+                const checkin = document.getElementById('modal-checkin').value;
+                const checkout = document.getElementById('modal-checkout').value;
+                const guests = document.getElementById('modal-guests').value;
+                const nights = document.getElementById('estimate-nights').innerText;
+                const total = document.getElementById('estimate-total').innerText;
+
+                const message = `Hello Fanco Hospitality Hotel! I would like to make a booking inquiry:\n\n` +
+                                `• Option: ${room}\n` +
+                                `• Name: ${name}\n` +
+                                `• Phone: ${phone}\n` +
+                                `• Check-In: ${checkin}\n` +
+                                `• Check-Out: ${checkout}\n` +
+                                `• Guests: ${guests}\n` +
+                                `• Duration: ${nights}\n` +
+                                `• Est. Total: ${total}`;
+
+                window.open(`https://wa.me/233551504549?text=${encodeURIComponent(message)}`, '_blank');
+                closeBookingModal();
+            });
+        });
+
+        function openBookingModal(roomTitle, nightlyRate) {
+            document.getElementById('modal-room-title').innerText = roomTitle;
+            document.getElementById('modal-room-rate').value = nightlyRate;
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            calculateEstimate();
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function calculateEstimate() {
+            const rate = parseFloat(document.getElementById('modal-room-rate').value) || 0;
+            const estimateBox = document.getElementById('estimate-box');
+
+            if (rate === 0) {
+                estimateBox.style.display = 'none';
+                document.getElementById('estimate-nights').innerText = 'Custom Event';
+                document.getElementById('estimate-total').innerText = 'Quote Requested';
+                return;
+            }
+            estimateBox.style.display = 'flex';
+
+            const checkinVal = document.getElementById('modal-checkin').value;
+            const checkoutVal = document.getElementById('modal-checkout').value;
+
+            if (checkinVal && checkoutVal) {
+                const start = new Date(checkinVal);
+                const end = new Date(checkoutVal);
+                const nights = Math.max(1, Math.ceil((end - start) / (1000 * 60 * 60 * 24)));
+                document.getElementById('estimate-nights').innerText = `${nights} Night${nights > 1 ? 's' : ''}`;
+                document.getElementById('estimate-total').innerText = `GH₵${(nights * rate).toLocaleString()}`;
+            }
+        }
+    </script>
+</body>
+</html>
